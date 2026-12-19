@@ -1,0 +1,5 @@
+name: app_integrations
+description: Internal adapters for application I/O.
+publish_to: none
+environment:
+  sdk: ^3.10.0
